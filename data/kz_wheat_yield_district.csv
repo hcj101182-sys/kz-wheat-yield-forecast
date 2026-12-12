@@ -1,0 +1,1746 @@
+oblast,district,year,yield_t_ha
+Akmola,Аккольский,1997,0.46
+Akmola,Аккольский,1998,0.36
+Akmola,Аккольский,1999,1.47
+Akmola,Аккольский,2000,0.89
+Akmola,Аккольский,2001,1.17
+Akmola,Аккольский,2002,0.83
+Akmola,Аккольский,2003,0.8
+Akmola,Аккольский,2004,0.49
+Akmola,Аккольский,2005,0.7
+Akmola,Аккольский,2006,0.95
+Akmola,Аккольский,2007,0.9
+Akmola,Аккольский,2008,0.4
+Akmola,Аккольский,2009,1.27
+Akmola,Аккольский,2010,0.58
+Akmola,Аккольский,2011,1.26
+Akmola,Аккольский,2012,0.58
+Akmola,Аккольский,2013,0.88
+Akmola,Аккольский,2014,0.83
+Akmola,Аккольский,2015,1.05
+Akmola,Аккольский,2016,1.03
+Akmola,Аккольский,2017,0.93
+Akmola,Аккольский,2018,1.04
+Akmola,Аккольский,2019,0.98
+Akmola,Аккольский,2020,1.2
+Akmola,Аккольский,2021,0.917
+Akmola,Аккольский,2022,1.08
+Akmola,Аккольский,2023,0.53
+Akmola,Аккольский,2024,1.43
+Akmola,Аккольский,2025,1.55
+Akmola,Аршалынский,1991,0.83
+Akmola,Аршалынский,1992,1.72
+Akmola,Аршалынский,1993,1.12
+Akmola,Аршалынский,1994,0.65
+Akmola,Аршалынский,1995,0.79
+Akmola,Аршалынский,1996,0.97
+Akmola,Аршалынский,1997,0.65
+Akmola,Аршалынский,1998,0.48
+Akmola,Аршалынский,1999,1.1
+Akmola,Аршалынский,2000,0.81
+Akmola,Аршалынский,2001,0.94
+Akmola,Аршалынский,2002,0.85
+Akmola,Аршалынский,2003,0.66
+Akmola,Аршалынский,2004,0.84
+Akmola,Аршалынский,2005,0.63
+Akmola,Аршалынский,2006,0.91
+Akmola,Аршалынский,2007,1.2
+Akmola,Аршалынский,2008,0.77
+Akmola,Аршалынский,2009,1.13
+Akmola,Аршалынский,2010,0.79
+Akmola,Аршалынский,2011,1.26
+Akmola,Аршалынский,2012,0.74
+Akmola,Аршалынский,2013,1.13
+Akmola,Аршалынский,2014,1.09
+Akmola,Аршалынский,2015,1.08
+Akmola,Аршалынский,2016,0.93
+Akmola,Аршалынский,2017,0.77
+Akmola,Аршалынский,2018,1.06
+Akmola,Аршалынский,2019,0.74
+Akmola,Аршалынский,2020,1.3
+Akmola,Аршалынский,2021,0.929
+Akmola,Аршалынский,2022,0.91
+Akmola,Аршалынский,2023,0.54
+Akmola,Аршалынский,2024,1.31
+Akmola,Аршалынский,2025,1.34
+Akmola,Астраханский,1991,0.79
+Akmola,Астраханский,1992,1.76
+Akmola,Астраханский,1993,0.94
+Akmola,Астраханский,1994,0.52
+Akmola,Астраханский,1995,0.56
+Akmola,Астраханский,1996,0.62
+Akmola,Астраханский,1997,0.54
+Akmola,Астраханский,1998,0.36
+Akmola,Астраханский,1999,1.34
+Akmola,Астраханский,2000,0.74
+Akmola,Астраханский,2001,1.04
+Akmola,Астраханский,2002,0.83
+Akmola,Астраханский,2003,0.81
+Akmola,Астраханский,2004,0.7
+Akmola,Астраханский,2005,0.82
+Akmola,Астраханский,2006,0.64
+Akmola,Астраханский,2007,0.83
+Akmola,Астраханский,2008,0.59
+Akmola,Астраханский,2009,0.95
+Akmola,Астраханский,2010,0.39
+Akmola,Астраханский,2011,1.26
+Akmola,Астраханский,2012,0.64
+Akmola,Астраханский,2013,0.98
+Akmola,Астраханский,2014,1.12
+Akmola,Астраханский,2015,1.06
+Akmola,Астраханский,2016,1.17
+Akmola,Астраханский,2017,1.06
+Akmola,Астраханский,2018,1.19
+Akmola,Астраханский,2019,0.89
+Akmola,Астраханский,2020,1.15
+Akmola,Астраханский,2021,1.031
+Akmola,Астраханский,2022,0.98
+Akmola,Астраханский,2023,0.67
+Akmola,Астраханский,2024,1.3
+Akmola,Астраханский,2025,1.45
+Akmola,Атбасарский,1991,0.74
+Akmola,Атбасарский,1992,1.6
+Akmola,Атбасарский,1993,1.04
+Akmola,Атбасарский,1994,0.7
+Akmola,Атбасарский,1995,0.64
+Akmola,Атбасарский,1996,0.58
+Akmola,Атбасарский,1997,0.49
+Akmola,Атбасарский,1998,0.27
+Akmola,Атбасарский,1999,1.31
+Akmola,Атбасарский,2000,0.64
+Akmola,Атбасарский,2001,1.07
+Akmola,Атбасарский,2002,0.86
+Akmola,Атбасарский,2003,1.01
+Akmola,Атбасарский,2004,0.58
+Akmola,Атбасарский,2005,0.84
+Akmola,Атбасарский,2006,0.85
+Akmola,Атбасарский,2007,1.04
+Akmola,Атбасарский,2008,0.79
+Akmola,Атбасарский,2009,1.22
+Akmola,Атбасарский,2010,0.51
+Akmola,Атбасарский,2011,1.5
+Akmola,Атбасарский,2012,0.58
+Akmola,Атбасарский,2013,0.94
+Akmola,Атбасарский,2014,1.08
+Akmola,Атбасарский,2015,0.98
+Akmola,Атбасарский,2016,1.08
+Akmola,Атбасарский,2017,1.15
+Akmola,Атбасарский,2018,1.09
+Akmola,Атбасарский,2019,0.96
+Akmola,Атбасарский,2020,1.06
+Akmola,Атбасарский,2021,0.861
+Akmola,Атбасарский,2022,1.227
+Akmola,Атбасарский,2023,0.87
+Akmola,Атбасарский,2024,1.16
+Akmola,Атбасарский,2025,1.58
+Akmola,Биржан сал,1998,0.17
+Akmola,Биржан сал,1999,1.33
+Akmola,Биржан сал,2000,1.16
+Akmola,Биржан сал,2001,1.39
+Akmola,Биржан сал,2002,1.34
+Akmola,Биржан сал,2003,0.88
+Akmola,Биржан сал,2004,0.65
+Akmola,Биржан сал,2005,1.08
+Akmola,Биржан сал,2006,1.33
+Akmola,Биржан сал,2007,1.57
+Akmola,Биржан сал,2008,0.41
+Akmola,Биржан сал,2009,1.54
+Akmola,Биржан сал,2010,0.61
+Akmola,Биржан сал,2011,1.58
+Akmola,Биржан сал,2012,0.55
+Akmola,Биржан сал,2013,0.99
+Akmola,Биржан сал,2014,1.17
+Akmola,Биржан сал,2015,1.15
+Akmola,Биржан сал,2016,1.04
+Akmola,Биржан сал,2017,1.06
+Akmola,Биржан сал,2018,1.31
+Akmola,Биржан сал,2019,1.05
+Akmola,Биржан сал,2020,1.27
+Akmola,Биржан сал,2021,0.681
+Akmola,Биржан сал,2022,0.749
+Akmola,Биржан сал,2023,0.58
+Akmola,Биржан сал,2024,1.73
+Akmola,Биржан сал,2025,1.76
+Akmola,Буландынский,1991,0.85
+Akmola,Буландынский,1992,1.95
+Akmola,Буландынский,1993,0.97
+Akmola,Буландынский,1994,0.91
+Akmola,Буландынский,1995,0.85
+Akmola,Буландынский,1996,0.53
+Akmola,Буландынский,1997,0.71
+Akmola,Буландынский,1998,0.44
+Akmola,Буландынский,1999,1.33
+Akmola,Буландынский,2000,0.76
+Akmola,Буландынский,2001,0.87
+Akmola,Буландынский,2002,0.63
+Akmola,Буландынский,2003,0.81
+Akmola,Буландынский,2004,0.64
+Akmola,Буландынский,2005,0.95
+Akmola,Буландынский,2006,1.16
+Akmola,Буландынский,2007,1.14
+Akmola,Буландынский,2008,0.64
+Akmola,Буландынский,2009,1.33
+Akmola,Буландынский,2010,0.69
+Akmola,Буландынский,2011,1.58
+Akmola,Буландынский,2012,0.89
+Akmola,Буландынский,2013,0.91
+Akmola,Буландынский,2014,1.05
+Akmola,Буландынский,2015,1.24
+Akmola,Буландынский,2016,1.26
+Akmola,Буландынский,2017,1.3
+Akmola,Буландынский,2018,1.28
+Akmola,Буландынский,2019,1.18
+Akmola,Буландынский,2020,1.28
+Akmola,Буландынский,2021,1.001
+Akmola,Буландынский,2022,1.522
+Akmola,Буландынский,2023,0.75
+Akmola,Буландынский,2024,1.9
+Akmola,Буландынский,2025,2.33
+Akmola,Бурабайский,1998,0.49
+Akmola,Бурабайский,1999,1.65
+Akmola,Бурабайский,2000,1.01
+Akmola,Бурабайский,2001,1.46
+Akmola,Бурабайский,2002,1.1
+Akmola,Бурабайский,2003,0.97
+Akmola,Бурабайский,2004,0.82
+Akmola,Бурабайский,2005,1.17
+Akmola,Бурабайский,2006,1.38
+Akmola,Бурабайский,2007,1.25
+Akmola,Бурабайский,2008,0.75
+Akmola,Бурабайский,2009,1.41
+Akmola,Бурабайский,2010,0.66
+Akmola,Бурабайский,2011,1.79
+Akmola,Бурабайский,2012,1.1
+Akmola,Бурабайский,2013,0.85
+Akmola,Бурабайский,2014,1.21
+Akmola,Бурабайский,2015,1.19
+Akmola,Бурабайский,2016,1.11
+Akmola,Бурабайский,2017,1.43
+Akmola,Бурабайский,2018,1.49
+Akmola,Бурабайский,2019,1.39
+Akmola,Бурабайский,2020,1.22
+Akmola,Бурабайский,2021,1.016
+Akmola,Бурабайский,2022,1.341
+Akmola,Бурабайский,2023,0.82
+Akmola,Бурабайский,2024,1.95
+Akmola,Бурабайский,2025,2.28
+Akmola,Егиндыкольский,1991,0.75
+Akmola,Егиндыкольский,1992,1.96
+Akmola,Егиндыкольский,1993,0.93
+Akmola,Егиндыкольский,1994,0.48
+Akmola,Егиндыкольский,1995,0.44
+Akmola,Егиндыкольский,1996,0.69
+Akmola,Егиндыкольский,1997,0.39
+Akmola,Егиндыкольский,1998,0.32
+Akmola,Егиндыкольский,1999,1.16
+Akmola,Егиндыкольский,2000,0.6
+Akmola,Егиндыкольский,2001,1.2
+Akmola,Егиндыкольский,2002,0.64
+Akmola,Егиндыкольский,2003,0.73
+Akmola,Егиндыкольский,2004,0.68
+Akmola,Егиндыкольский,2005,0.62
+Akmola,Егиндыкольский,2006,0.64
+Akmola,Егиндыкольский,2007,0.75
+Akmola,Егиндыкольский,2008,0.67
+Akmola,Егиндыкольский,2009,0.8
+Akmola,Егиндыкольский,2010,0.43
+Akmola,Егиндыкольский,2011,1.09
+Akmola,Егиндыкольский,2012,0.57
+Akmola,Егиндыкольский,2013,1.02
+Akmola,Егиндыкольский,2014,1.08
+Akmola,Егиндыкольский,2015,0.98
+Akmola,Егиндыкольский,2016,1.03
+Akmola,Егиндыкольский,2017,0.87
+Akmola,Егиндыкольский,2018,0.93
+Akmola,Егиндыкольский,2019,0.72
+Akmola,Егиндыкольский,2020,1.12
+Akmola,Егиндыкольский,2021,1.033
+Akmola,Егиндыкольский,2022,0.975
+Akmola,Егиндыкольский,2023,0.59
+Akmola,Егиндыкольский,2024,0.99
+Akmola,Егиндыкольский,2025,1.22
+Akmola,Ерейментауский,1991,1.0
+Akmola,Ерейментауский,1992,1.65
+Akmola,Ерейментауский,1993,0.94
+Akmola,Ерейментауский,1994,0.38
+Akmola,Ерейментауский,1995,0.49
+Akmola,Ерейментауский,1996,0.83
+Akmola,Ерейментауский,1997,0.46
+Akmola,Ерейментауский,1998,0.32
+Akmola,Ерейментауский,1999,0.63
+Akmola,Ерейментауский,2000,0.71
+Akmola,Ерейментауский,2001,1.14
+Akmola,Ерейментауский,2002,0.86
+Akmola,Ерейментауский,2003,0.54
+Akmola,Ерейментауский,2004,0.59
+Akmola,Ерейментауский,2005,0.44
+Akmola,Ерейментауский,2006,0.87
+Akmola,Ерейментауский,2007,0.93
+Akmola,Ерейментауский,2008,0.43
+Akmola,Ерейментауский,2009,0.8
+Akmola,Ерейментауский,2010,0.37
+Akmola,Ерейментауский,2011,0.56
+Akmola,Ерейментауский,2012,0.47
+Akmola,Ерейментауский,2013,0.92
+Akmola,Ерейментауский,2014,0.5
+Akmola,Ерейментауский,2015,0.66
+Akmola,Ерейментауский,2016,0.76
+Akmola,Ерейментауский,2017,0.47
+Akmola,Ерейментауский,2018,0.97
+Akmola,Ерейментауский,2019,0.62
+Akmola,Ерейментауский,2020,0.95
+Akmola,Ерейментауский,2021,1.014
+Akmola,Ерейментауский,2022,1.053
+Akmola,Ерейментауский,2023,0.27
+Akmola,Ерейментауский,2024,1.2
+Akmola,Ерейментауский,2025,1.41
+Akmola,Есильский,1997,0.68
+Akmola,Есильский,1998,0.29
+Akmola,Есильский,1999,1.04
+Akmola,Есильский,2000,0.51
+Akmola,Есильский,2001,0.87
+Akmola,Есильский,2002,0.87
+Akmola,Есильский,2003,0.82
+Akmola,Есильский,2004,0.54
+Akmola,Есильский,2005,0.72
+Akmola,Есильский,2006,0.8
+Akmola,Есильский,2007,1.21
+Akmola,Есильский,2008,0.65
+Akmola,Есильский,2009,0.81
+Akmola,Есильский,2010,0.31
+Akmola,Есильский,2011,1.94
+Akmola,Есильский,2012,0.59
+Akmola,Есильский,2013,0.84
+Akmola,Есильский,2014,1.02
+Akmola,Есильский,2015,1.04
+Akmola,Есильский,2016,1.09
+Akmola,Есильский,2017,1.18
+Akmola,Есильский,2018,0.88
+Akmola,Есильский,2019,0.82
+Akmola,Есильский,2020,0.94
+Akmola,Есильский,2021,0.658
+Akmola,Есильский,2022,1.119
+Akmola,Есильский,2023,0.75
+Akmola,Есильский,2024,1.05
+Akmola,Есильский,2025,1.31
+Akmola,Жаксынский,1997,0.61
+Akmola,Жаксынский,1998,0.31
+Akmola,Жаксынский,1999,1.33
+Akmola,Жаксынский,2000,0.51
+Akmola,Жаксынский,2001,0.91
+Akmola,Жаксынский,2002,0.83
+Akmola,Жаксынский,2003,1.13
+Akmola,Жаксынский,2004,0.92
+Akmola,Жаксынский,2005,0.92
+Akmola,Жаксынский,2006,1.2
+Akmola,Жаксынский,2007,1.65
+Akmola,Жаксынский,2008,0.9
+Akmola,Жаксынский,2009,1.23
+Akmola,Жаксынский,2010,0.54
+Akmola,Жаксынский,2011,2.04
+Akmola,Жаксынский,2012,0.81
+Akmola,Жаксынский,2013,1.02
+Akmola,Жаксынский,2014,1.33
+Akmola,Жаксынский,2015,1.33
+Akmola,Жаксынский,2016,1.23
+Akmola,Жаксынский,2017,1.36
+Akmola,Жаксынский,2018,1.28
+Akmola,Жаксынский,2019,1.13
+Akmola,Жаксынский,2020,1.01
+Akmola,Жаксынский,2021,0.816
+Akmola,Жаксынский,2022,1.215
+Akmola,Жаксынский,2023,0.79
+Akmola,Жаксынский,2024,0.93
+Akmola,Жаксынский,2025,1.56
+Akmola,Жаркаинский,1997,0.33
+Akmola,Жаркаинский,1998,0.22
+Akmola,Жаркаинский,1999,0.92
+Akmola,Жаркаинский,2000,0.8
+Akmola,Жаркаинский,2001,0.92
+Akmola,Жаркаинский,2002,0.72
+Akmola,Жаркаинский,2003,0.87
+Akmola,Жаркаинский,2004,0.75
+Akmola,Жаркаинский,2005,0.65
+Akmola,Жаркаинский,2006,0.49
+Akmola,Жаркаинский,2007,1.08
+Akmola,Жаркаинский,2008,0.92
+Akmola,Жаркаинский,2009,0.92
+Akmola,Жаркаинский,2010,0.44
+Akmola,Жаркаинский,2011,1.69
+Akmola,Жаркаинский,2012,0.64
+Akmola,Жаркаинский,2013,1.18
+Akmola,Жаркаинский,2014,1.05
+Akmola,Жаркаинский,2015,0.98
+Akmola,Жаркаинский,2016,1.03
+Akmola,Жаркаинский,2017,0.88
+Akmola,Жаркаинский,2018,0.81
+Akmola,Жаркаинский,2019,0.71
+Akmola,Жаркаинский,2020,0.78
+Akmola,Жаркаинский,2021,0.465
+Akmola,Жаркаинский,2022,1.024
+Akmola,Жаркаинский,2023,0.45
+Akmola,Жаркаинский,2024,0.75
+Akmola,Жаркаинский,2025,1.13
+Akmola,Зерендинский,1991,0.67
+Akmola,Зерендинский,1992,1.75
+Akmola,Зерендинский,1993,0.9
+Akmola,Зерендинский,1994,0.5
+Akmola,Зерендинский,1995,0.65
+Akmola,Зерендинский,1996,0.57
+Akmola,Зерендинский,1998,0.48
+Akmola,Зерендинский,1999,1.8
+Akmola,Зерендинский,2000,1.05
+Akmola,Зерендинский,2001,1.36
+Akmola,Зерендинский,2002,1.11
+Akmola,Зерендинский,2003,0.92
+Akmola,Зерендинский,2004,0.96
+Akmola,Зерендинский,2005,1.16
+Akmola,Зерендинский,2006,1.51
+Akmola,Зерендинский,2007,1.61
+Akmola,Зерендинский,2008,1.03
+Akmola,Зерендинский,2009,1.44
+Akmola,Зерендинский,2010,0.95
+Akmola,Зерендинский,2011,2.22
+Akmola,Зерендинский,2012,1.24
+Akmola,Зерендинский,2013,1.09
+Akmola,Зерендинский,2014,1.15
+Akmola,Зерендинский,2015,1.43
+Akmola,Зерендинский,2016,1.23
+Akmola,Зерендинский,2017,1.87
+Akmola,Зерендинский,2018,1.89
+Akmola,Зерендинский,2019,1.29
+Akmola,Зерендинский,2020,1.38
+Akmola,Зерендинский,2021,0.965
+Akmola,Зерендинский,2022,1.52
+Akmola,Зерендинский,2023,0.87
+Akmola,Зерендинский,2024,1.92
+Akmola,Зерендинский,2025,2.26
+Akmola,Коргалжынский,1991,0.7
+Akmola,Коргалжынский,1992,1.85
+Akmola,Коргалжынский,1993,0.91
+Akmola,Коргалжынский,1994,0.37
+Akmola,Коргалжынский,1995,0.28
+Akmola,Коргалжынский,1996,0.7
+Akmola,Коргалжынский,1997,0.39
+Akmola,Коргалжынский,1998,0.27
+Akmola,Коргалжынский,1999,0.81
+Akmola,Коргалжынский,2000,0.45
+Akmola,Коргалжынский,2001,0.85
+Akmola,Коргалжынский,2002,0.5
+Akmola,Коргалжынский,2003,0.49
+Akmola,Коргалжынский,2004,0.47
+Akmola,Коргалжынский,2005,0.37
+Akmola,Коргалжынский,2006,0.52
+Akmola,Коргалжынский,2007,0.69
+Akmola,Коргалжынский,2008,0.51
+Akmola,Коргалжынский,2009,0.62
+Akmola,Коргалжынский,2010,0.38
+Akmola,Коргалжынский,2011,0.92
+Akmola,Коргалжынский,2012,0.58
+Akmola,Коргалжынский,2013,1.04
+Akmola,Коргалжынский,2014,0.9
+Akmola,Коргалжынский,2015,0.73
+Akmola,Коргалжынский,2016,0.92
+Akmola,Коргалжынский,2017,0.73
+Akmola,Коргалжынский,2018,1.03
+Akmola,Коргалжынский,2019,0.65
+Akmola,Коргалжынский,2020,1.13
+Akmola,Коргалжынский,2021,0.997
+Akmola,Коргалжынский,2022,0.705
+Akmola,Коргалжынский,2023,0.48
+Akmola,Коргалжынский,2024,1.17
+Akmola,Коргалжынский,2025,1.23
+Akmola,Сандыктауский,1991,0.65
+Akmola,Сандыктауский,1992,1.91
+Akmola,Сандыктауский,1993,0.73
+Akmola,Сандыктауский,1994,0.78
+Akmola,Сандыктауский,1995,0.82
+Akmola,Сандыктауский,1996,0.66
+Akmola,Сандыктауский,1997,0.95
+Akmola,Сандыктауский,1998,0.63
+Akmola,Сандыктауский,1999,1.68
+Akmola,Сандыктауский,2000,0.92
+Akmola,Сандыктауский,2001,1.14
+Akmola,Сандыктауский,2002,1.06
+Akmola,Сандыктауский,2003,1.14
+Akmola,Сандыктауский,2004,0.79
+Akmola,Сандыктауский,2005,1.14
+Akmola,Сандыктауский,2006,1.31
+Akmola,Сандыктауский,2007,1.33
+Akmola,Сандыктауский,2008,1.0
+Akmola,Сандыктауский,2009,1.33
+Akmola,Сандыктауский,2010,0.75
+Akmola,Сандыктауский,2011,1.81
+Akmola,Сандыктауский,2012,0.94
+Akmola,Сандыктауский,2013,0.95
+Akmola,Сандыктауский,2014,1.39
+Akmola,Сандыктауский,2015,1.37
+Akmola,Сандыктауский,2016,1.34
+Akmola,Сандыктауский,2017,1.64
+Akmola,Сандыктауский,2018,1.49
+Akmola,Сандыктауский,2019,1.36
+Akmola,Сандыктауский,2020,1.68
+Akmola,Сандыктауский,2021,1.181
+Akmola,Сандыктауский,2022,2.049
+Akmola,Сандыктауский,2023,1.23
+Akmola,Сандыктауский,2024,1.86
+Akmola,Сандыктауский,2025,2.37
+Akmola,Целиноградский,1991,0.76
+Akmola,Целиноградский,1992,1.95
+Akmola,Целиноградский,1993,1.15
+Akmola,Целиноградский,1994,0.63
+Akmola,Целиноградский,1995,0.62
+Akmola,Целиноградский,1996,1.0
+Akmola,Целиноградский,1997,0.64
+Akmola,Целиноградский,1998,0.46
+Akmola,Целиноградский,1999,1.21
+Akmola,Целиноградский,2000,0.85
+Akmola,Целиноградский,2001,1.1
+Akmola,Целиноградский,2002,0.85
+Akmola,Целиноградский,2003,0.95
+Akmola,Целиноградский,2004,0.69
+Akmola,Целиноградский,2005,0.69
+Akmola,Целиноградский,2006,0.7
+Akmola,Целиноградский,2007,0.82
+Akmola,Целиноградский,2008,0.67
+Akmola,Целиноградский,2009,0.9
+Akmola,Целиноградский,2010,0.42
+Akmola,Целиноградский,2011,1.04
+Akmola,Целиноградский,2012,0.54
+Akmola,Целиноградский,2013,1.11
+Akmola,Целиноградский,2014,0.97
+Akmola,Целиноградский,2015,0.91
+Akmola,Целиноградский,2016,1.11
+Akmola,Целиноградский,2017,0.72
+Akmola,Целиноградский,2018,1.18
+Akmola,Целиноградский,2019,0.8
+Akmola,Целиноградский,2020,1.29
+Akmola,Целиноградский,2021,0.963
+Akmola,Целиноградский,2022,0.72
+Akmola,Целиноградский,2023,0.51
+Akmola,Целиноградский,2024,1.29
+Akmola,Целиноградский,2025,1.38
+Akmola,Шортандинский,1991,0.69
+Akmola,Шортандинский,1992,2.2
+Akmola,Шортандинский,1993,0.98
+Akmola,Шортандинский,1994,0.84
+Akmola,Шортандинский,1995,0.85
+Akmola,Шортандинский,1996,0.74
+Akmola,Шортандинский,1997,0.7
+Akmola,Шортандинский,1998,0.41
+Akmola,Шортандинский,2000,1.04
+Akmola,Шортандинский,2001,1.25
+Akmola,Шортандинский,2002,1.07
+Akmola,Шортандинский,2003,1.14
+Akmola,Шортандинский,2004,0.85
+Akmola,Шортандинский,2005,0.91
+Akmola,Шортандинский,2006,1.04
+Akmola,Шортандинский,2007,0.93
+Akmola,Шортандинский,2008,0.68
+Akmola,Шортандинский,2009,1.19
+Akmola,Шортандинский,2010,0.42
+Akmola,Шортандинский,2011,1.15
+Akmola,Шортандинский,2012,0.56
+Akmola,Шортандинский,2013,1.02
+Akmola,Шортандинский,2014,0.89
+Akmola,Шортандинский,2015,1.09
+Akmola,Шортандинский,2016,1.23
+Akmola,Шортандинский,2017,0.96
+Akmola,Шортандинский,2018,1.43
+Akmola,Шортандинский,2019,1.02
+Akmola,Шортандинский,2020,1.49
+Akmola,Шортандинский,2021,1.185
+Akmola,Шортандинский,2022,1.217
+Akmola,Шортандинский,2023,0.65
+Akmola,Шортандинский,2024,1.49
+Akmola,Шортандинский,2025,1.67
+Akmola,г.а. Кокшетау,1998,0.55
+Akmola,г.а. Кокшетау,1999,1.28
+Akmola,г.а. Кокшетау,2000,0.32
+Akmola,г.а. Кокшетау,2001,0.67
+Akmola,г.а. Кокшетау,2002,0.91
+Akmola,г.а. Кокшетау,2003,0.51
+Akmola,г.а. Кокшетау,2004,0.21
+Akmola,г.а. Кокшетау,2005,0.45
+Akmola,г.а. Кокшетау,2006,0.73
+Akmola,г.а. Кокшетау,2007,0.97
+Akmola,г.а. Кокшетау,2008,0.16
+Akmola,г.а. Кокшетау,2009,0.48
+Akmola,г.а. Кокшетау,2010,0.28
+Akmola,г.а. Кокшетау,2011,1.68
+Akmola,г.а. Кокшетау,2012,0.54
+Akmola,г.а. Кокшетау,2013,0.71
+Akmola,г.а. Кокшетау,2014,0.93
+Akmola,г.а. Кокшетау,2015,0.6
+Akmola,г.а. Кокшетау,2016,1.24
+Akmola,г.а. Кокшетау,2017,1.92
+Akmola,г.а. Кокшетау,2018,1.07
+Akmola,г.а. Кокшетау,2019,1.04
+Akmola,г.а. Кокшетау,2020,1.71
+Akmola,г.а. Кокшетау,2021,1.038
+Akmola,г.а. Кокшетау,2022,1.47
+Akmola,г.а. Кокшетау,2023,0.73
+Akmola,г.а. Кокшетау,2024,1.78
+Akmola,г.а. Кокшетау,2025,1.33
+Akmola,г.а. Степногорск,1997,0.22
+Akmola,г.а. Степногорск,1998,0.09
+Akmola,г.а. Степногорск,2000,1.16
+Akmola,г.а. Степногорск,2001,0.82
+Akmola,г.а. Степногорск,2002,0.91
+Akmola,г.а. Степногорск,2003,0.18
+Akmola,г.а. Степногорск,2004,0.3
+Akmola,г.а. Степногорск,2005,0.17
+Akmola,г.а. Степногорск,2006,0.49
+Akmola,г.а. Степногорск,2007,0.91
+Akmola,г.а. Степногорск,2009,0.62
+Akmola,г.а. Степногорск,2010,0.07
+Akmola,г.а. Степногорск,2011,0.52
+Akmola,г.а. Степногорск,2012,0.41
+Akmola,г.а. Степногорск,2013,1.03
+Akmola,г.а. Степногорск,2014,0.23
+Akmola,г.а. Степногорск,2015,0.42
+Akmola,г.а. Степногорск,2016,0.52
+Akmola,г.а. Степногорск,2017,0.51
+Akmola,г.а. Степногорск,2018,0.64
+Akmola,г.а. Степногорск,2019,0.55
+Akmola,г.а. Степногорск,2020,0.96
+Akmola,г.а. Степногорск,2021,1.012
+Akmola,г.а. Степногорск,2022,0.904
+Akmola,г.а. Степногорск,2023,0.24
+Akmola,г.а. Степногорск,2024,1.42
+Akmola,г.а. Степногорск,2025,1.83
+Kostanay,Altynsarin,1990,1.29
+Kostanay,Altynsarin,1991,0.39
+Kostanay,Altynsarin,1992,1.32
+Kostanay,Altynsarin,1993,0.71
+Kostanay,Altynsarin,1994,1.0
+Kostanay,Altynsarin,1995,0.37
+Kostanay,Altynsarin,1996,0.8
+Kostanay,Altynsarin,1997,0.99
+Kostanay,Altynsarin,1998,0.38
+Kostanay,Altynsarin,1999,1.58
+Kostanay,Altynsarin,2000,0.96
+Kostanay,Altynsarin,2001,1.13
+Kostanay,Altynsarin,2002,1.15
+Kostanay,Altynsarin,2003,1.13
+Kostanay,Altynsarin,2004,0.8
+Kostanay,Altynsarin,2005,1.02
+Kostanay,Altynsarin,2006,1.6
+Kostanay,Altynsarin,2007,1.68
+Kostanay,Altynsarin,2008,1.29
+Kostanay,Altynsarin,2009,1.29
+Kostanay,Altynsarin,2010,0.66
+Kostanay,Altynsarin,2011,1.91
+Kostanay,Altynsarin,2012,0.55
+Kostanay,Altynsarin,2013,0.891
+Kostanay,Altynsarin,2014,1.113
+Kostanay,Altynsarin,2015,1.308
+Kostanay,Altynsarin,2016,1.029
+Kostanay,Altynsarin,2017,1.31
+Kostanay,Altynsarin,2018,1.242
+Kostanay,Altynsarin,2019,0.744
+Kostanay,Altynsarin,2020,1.04
+Kostanay,Altynsarin,2021,0.89
+Kostanay,Altynsarin,2022,1.89
+Kostanay,Altynsarin,2023,1.16
+Kostanay,Altynsarin,2024,1.33
+Kostanay,Altynsarin,2025,1.62
+Kostanay,Amangeldy,1991,0.24
+Kostanay,Amangeldy,1992,1.17
+Kostanay,Amangeldy,1993,0.99
+Kostanay,Amangeldy,1994,0.26
+Kostanay,Amangeldy,1995,0.26
+Kostanay,Amangeldy,1996,0.29
+Kostanay,Amangeldy,1997,0.25
+Kostanay,Amangeldy,1998,0.18
+Kostanay,Amangeldy,1999,0.73
+Kostanay,Amangeldy,2000,0.58
+Kostanay,Amangeldy,2001,0.82
+Kostanay,Amangeldy,2002,0.82
+Kostanay,Amangeldy,2003,0.86
+Kostanay,Amangeldy,2004,0.77
+Kostanay,Amangeldy,2005,0.75
+Kostanay,Amangeldy,2006,0.36
+Kostanay,Amangeldy,2007,0.9
+Kostanay,Amangeldy,2008,1.0
+Kostanay,Amangeldy,2009,0.83
+Kostanay,Amangeldy,2010,0.46
+Kostanay,Amangeldy,2011,1.39
+Kostanay,Amangeldy,2012,0.35
+Kostanay,Amangeldy,2013,1.121
+Kostanay,Amangeldy,2014,0.944
+Kostanay,Amangeldy,2015,0.885
+Kostanay,Amangeldy,2016,0.815
+Kostanay,Amangeldy,2017,0.73
+Kostanay,Amangeldy,2018,0.666
+Kostanay,Amangeldy,2019,0.694
+Kostanay,Amangeldy,2020,0.68
+Kostanay,Amangeldy,2021,0.36
+Kostanay,Amangeldy,2022,1.0
+Kostanay,Amangeldy,2023,0.54
+Kostanay,Amangeldy,2024,0.97
+Kostanay,Amangeldy,2025,1.09
+Kostanay,Arkalyk c.a.,1991,0.53
+Kostanay,Arkalyk c.a.,1992,1.67
+Kostanay,Arkalyk c.a.,1993,1.23
+Kostanay,Arkalyk c.a.,1994,0.55
+Kostanay,Arkalyk c.a.,1995,0.39
+Kostanay,Arkalyk c.a.,1996,0.56
+Kostanay,Arkalyk c.a.,1997,0.36
+Kostanay,Arkalyk c.a.,1998,0.33
+Kostanay,Arkalyk c.a.,1999,1.1
+Kostanay,Arkalyk c.a.,2000,0.74
+Kostanay,Arkalyk c.a.,2001,1.09
+Kostanay,Arkalyk c.a.,2002,1.04
+Kostanay,Arkalyk c.a.,2003,1.21
+Kostanay,Arkalyk c.a.,2004,1.06
+Kostanay,Arkalyk c.a.,2005,0.84
+Kostanay,Arkalyk c.a.,2006,0.54
+Kostanay,Arkalyk c.a.,2007,0.99
+Kostanay,Arkalyk c.a.,2008,1.0
+Kostanay,Arkalyk c.a.,2009,0.83
+Kostanay,Arkalyk c.a.,2010,0.51
+Kostanay,Arkalyk c.a.,2011,1.6
+Kostanay,Arkalyk c.a.,2012,0.35
+Kostanay,Arkalyk c.a.,2013,1.11
+Kostanay,Arkalyk c.a.,2014,0.742
+Kostanay,Arkalyk c.a.,2015,0.651
+Kostanay,Arkalyk c.a.,2016,0.668
+Kostanay,Arkalyk c.a.,2017,0.53
+Kostanay,Arkalyk c.a.,2018,0.736
+Kostanay,Arkalyk c.a.,2019,0.71
+Kostanay,Arkalyk c.a.,2020,0.95
+Kostanay,Arkalyk c.a.,2021,0.41
+Kostanay,Arkalyk c.a.,2022,0.86
+Kostanay,Arkalyk c.a.,2023,0.41
+Kostanay,Arkalyk c.a.,2024,0.95
+Kostanay,Arkalyk c.a.,2025,1.07
+Kostanay,Auliekol,1990,1.21
+Kostanay,Auliekol,1991,0.34
+Kostanay,Auliekol,1992,1.33
+Kostanay,Auliekol,1993,0.6
+Kostanay,Auliekol,1994,1.01
+Kostanay,Auliekol,1995,0.31
+Kostanay,Auliekol,1996,0.53
+Kostanay,Auliekol,1997,0.91
+Kostanay,Auliekol,1998,0.32
+Kostanay,Auliekol,1999,1.54
+Kostanay,Auliekol,2000,0.76
+Kostanay,Auliekol,2001,1.0
+Kostanay,Auliekol,2002,1.0
+Kostanay,Auliekol,2003,0.88
+Kostanay,Auliekol,2004,0.54
+Kostanay,Auliekol,2005,0.8
+Kostanay,Auliekol,2006,0.9
+Kostanay,Auliekol,2007,1.3
+Kostanay,Auliekol,2008,1.07
+Kostanay,Auliekol,2009,0.8
+Kostanay,Auliekol,2010,0.48
+Kostanay,Auliekol,2011,1.64
+Kostanay,Auliekol,2012,0.35
+Kostanay,Auliekol,2013,0.722
+Kostanay,Auliekol,2014,0.885
+Kostanay,Auliekol,2015,0.912
+Kostanay,Auliekol,2016,0.934
+Kostanay,Auliekol,2017,0.99
+Kostanay,Auliekol,2018,0.856
+Kostanay,Auliekol,2019,0.303
+Kostanay,Auliekol,2020,0.95
+Kostanay,Auliekol,2021,0.42
+Kostanay,Auliekol,2022,1.3
+Kostanay,Auliekol,2023,0.79
+Kostanay,Auliekol,2024,1.08
+Kostanay,Auliekol,2025,1.39
+Kostanay,Beimbet Maylin,1990,1.12
+Kostanay,Beimbet Maylin,1991,0.25
+Kostanay,Beimbet Maylin,1992,1.26
+Kostanay,Beimbet Maylin,1993,0.66
+Kostanay,Beimbet Maylin,1994,1.07
+Kostanay,Beimbet Maylin,1995,0.34
+Kostanay,Beimbet Maylin,1996,0.46
+Kostanay,Beimbet Maylin,1997,0.95
+Kostanay,Beimbet Maylin,1998,0.27
+Kostanay,Beimbet Maylin,1999,1.3
+Kostanay,Beimbet Maylin,2000,0.88
+Kostanay,Beimbet Maylin,2001,1.09
+Kostanay,Beimbet Maylin,2002,1.08
+Kostanay,Beimbet Maylin,2003,1.16
+Kostanay,Beimbet Maylin,2004,0.78
+Kostanay,Beimbet Maylin,2005,1.0
+Kostanay,Beimbet Maylin,2006,1.43
+Kostanay,Beimbet Maylin,2007,1.42
+Kostanay,Beimbet Maylin,2008,0.98
+Kostanay,Beimbet Maylin,2009,0.99
+Kostanay,Beimbet Maylin,2010,0.64
+Kostanay,Beimbet Maylin,2011,1.9
+Kostanay,Beimbet Maylin,2012,0.52
+Kostanay,Beimbet Maylin,2013,0.623
+Kostanay,Beimbet Maylin,2014,0.871
+Kostanay,Beimbet Maylin,2015,1.13
+Kostanay,Beimbet Maylin,2016,1.035
+Kostanay,Beimbet Maylin,2017,1.21
+Kostanay,Beimbet Maylin,2018,1.106
+Kostanay,Beimbet Maylin,2019,0.57
+Kostanay,Beimbet Maylin,2020,0.78
+Kostanay,Beimbet Maylin,2021,0.5
+Kostanay,Beimbet Maylin,2022,1.29
+Kostanay,Beimbet Maylin,2023,1.38
+Kostanay,Beimbet Maylin,2024,1.17
+Kostanay,Beimbet Maylin,2025,1.52
+Kostanay,Denisov,1990,1.19
+Kostanay,Denisov,1991,0.25
+Kostanay,Denisov,1992,1.48
+Kostanay,Denisov,1993,0.52
+Kostanay,Denisov,1994,0.98
+Kostanay,Denisov,1995,0.47
+Kostanay,Denisov,1996,0.65
+Kostanay,Denisov,1997,0.95
+Kostanay,Denisov,1998,0.35
+Kostanay,Denisov,1999,1.58
+Kostanay,Denisov,2000,1.24
+Kostanay,Denisov,2001,1.22
+Kostanay,Denisov,2002,0.95
+Kostanay,Denisov,2003,1.11
+Kostanay,Denisov,2004,0.81
+Kostanay,Denisov,2005,1.12
+Kostanay,Denisov,2006,1.71
+Kostanay,Denisov,2007,1.48
+Kostanay,Denisov,2008,0.94
+Kostanay,Denisov,2009,0.92
+Kostanay,Denisov,2010,0.7
+Kostanay,Denisov,2011,1.92
+Kostanay,Denisov,2012,0.48
+Kostanay,Denisov,2013,0.691
+Kostanay,Denisov,2014,0.772
+Kostanay,Denisov,2015,1.152
+Kostanay,Denisov,2016,0.964
+Kostanay,Denisov,2017,1.23
+Kostanay,Denisov,2018,1.099
+Kostanay,Denisov,2019,0.419
+Kostanay,Denisov,2020,0.61
+Kostanay,Denisov,2021,0.46
+Kostanay,Denisov,2022,1.11
+Kostanay,Denisov,2023,1.27
+Kostanay,Denisov,2024,1.0
+Kostanay,Denisov,2025,1.64
+Kostanay,Fedorov,1990,1.76
+Kostanay,Fedorov,1991,0.5
+Kostanay,Fedorov,1992,1.84
+Kostanay,Fedorov,1993,1.02
+Kostanay,Fedorov,1994,1.32
+Kostanay,Fedorov,1995,0.75
+Kostanay,Fedorov,1996,0.94
+Kostanay,Fedorov,1997,1.55
+Kostanay,Fedorov,1998,0.5
+Kostanay,Fedorov,1999,1.79
+Kostanay,Fedorov,2000,1.48
+Kostanay,Fedorov,2001,1.49
+Kostanay,Fedorov,2002,1.41
+Kostanay,Fedorov,2003,1.22
+Kostanay,Fedorov,2004,1.01
+Kostanay,Fedorov,2005,1.55
+Kostanay,Fedorov,2006,1.95
+Kostanay,Fedorov,2007,1.83
+Kostanay,Fedorov,2008,1.33
+Kostanay,Fedorov,2009,1.59
+Kostanay,Fedorov,2010,1.17
+Kostanay,Fedorov,2011,2.29
+Kostanay,Fedorov,2012,1.0
+Kostanay,Fedorov,2013,1.194
+Kostanay,Fedorov,2014,1.37
+Kostanay,Fedorov,2015,1.444
+Kostanay,Fedorov,2016,1.261
+Kostanay,Fedorov,2017,1.38
+Kostanay,Fedorov,2018,1.518
+Kostanay,Fedorov,2019,1.32
+Kostanay,Fedorov,2020,1.31
+Kostanay,Fedorov,2021,1.0
+Kostanay,Fedorov,2022,1.25
+Kostanay,Fedorov,2023,1.33
+Kostanay,Fedorov,2024,1.54
+Kostanay,Fedorov,2025,2.0
+Kostanay,Kamysty,1990,1.43
+Kostanay,Kamysty,1991,0.28
+Kostanay,Kamysty,1992,1.65
+Kostanay,Kamysty,1993,0.66
+Kostanay,Kamysty,1994,1.06
+Kostanay,Kamysty,1995,0.3
+Kostanay,Kamysty,1996,0.5
+Kostanay,Kamysty,1997,1.0
+Kostanay,Kamysty,1998,0.32
+Kostanay,Kamysty,1999,1.36
+Kostanay,Kamysty,2000,0.79
+Kostanay,Kamysty,2001,1.15
+Kostanay,Kamysty,2002,1.17
+Kostanay,Kamysty,2003,1.11
+Kostanay,Kamysty,2004,0.8
+Kostanay,Kamysty,2005,0.78
+Kostanay,Kamysty,2006,0.7
+Kostanay,Kamysty,2007,1.27
+Kostanay,Kamysty,2008,1.04
+Kostanay,Kamysty,2009,0.62
+Kostanay,Kamysty,2010,0.73
+Kostanay,Kamysty,2011,1.31
+Kostanay,Kamysty,2012,0.34
+Kostanay,Kamysty,2013,0.591
+Kostanay,Kamysty,2014,0.744
+Kostanay,Kamysty,2015,0.897
+Kostanay,Kamysty,2016,0.953
+Kostanay,Kamysty,2017,1.08
+Kostanay,Kamysty,2018,1.053
+Kostanay,Kamysty,2019,0.255
+Kostanay,Kamysty,2020,0.93
+Kostanay,Kamysty,2021,0.42
+Kostanay,Kamysty,2022,1.14
+Kostanay,Kamysty,2023,0.83
+Kostanay,Kamysty,2024,1.0
+Kostanay,Kamysty,2025,1.46
+Kostanay,Karabalyk,1990,1.49
+Kostanay,Karabalyk,1991,0.24
+Kostanay,Karabalyk,1992,1.62
+Kostanay,Karabalyk,1993,0.94
+Kostanay,Karabalyk,1994,1.22
+Kostanay,Karabalyk,1995,0.76
+Kostanay,Karabalyk,1996,0.89
+Kostanay,Karabalyk,1997,1.43
+Kostanay,Karabalyk,1998,0.48
+Kostanay,Karabalyk,1999,1.8
+Kostanay,Karabalyk,2000,1.26
+Kostanay,Karabalyk,2001,1.43
+Kostanay,Karabalyk,2002,1.42
+Kostanay,Karabalyk,2003,1.23
+Kostanay,Karabalyk,2004,0.82
+Kostanay,Karabalyk,2005,1.3
+Kostanay,Karabalyk,2006,2.01
+Kostanay,Karabalyk,2007,1.53
+Kostanay,Karabalyk,2008,1.21
+Kostanay,Karabalyk,2009,1.2
+Kostanay,Karabalyk,2010,1.15
+Kostanay,Karabalyk,2011,1.94
+Kostanay,Karabalyk,2012,0.86
+Kostanay,Karabalyk,2013,1.079
+Kostanay,Karabalyk,2014,1.131
+Kostanay,Karabalyk,2015,1.314
+Kostanay,Karabalyk,2016,1.318
+Kostanay,Karabalyk,2017,1.04
+Kostanay,Karabalyk,2018,1.208
+Kostanay,Karabalyk,2019,1.132
+Kostanay,Karabalyk,2020,0.86
+Kostanay,Karabalyk,2021,0.77
+Kostanay,Karabalyk,2022,1.42
+Kostanay,Karabalyk,2023,1.38
+Kostanay,Karabalyk,2024,1.64
+Kostanay,Karabalyk,2025,1.73
+Kostanay,Karasu,1990,1.29
+Kostanay,Karasu,1991,0.52
+Kostanay,Karasu,1992,1.49
+Kostanay,Karasu,1993,0.64
+Kostanay,Karasu,1994,0.74
+Kostanay,Karasu,1995,0.31
+Kostanay,Karasu,1996,0.51
+Kostanay,Karasu,1997,0.66
+Kostanay,Karasu,1998,0.32
+Kostanay,Karasu,1999,1.35
+Kostanay,Karasu,2000,0.85
+Kostanay,Karasu,2001,0.97
+Kostanay,Karasu,2002,1.17
+Kostanay,Karasu,2003,1.11
+Kostanay,Karasu,2004,0.63
+Kostanay,Karasu,2005,0.93
+Kostanay,Karasu,2006,1.09
+Kostanay,Karasu,2007,1.51
+Kostanay,Karasu,2008,1.12
+Kostanay,Karasu,2009,0.95
+Kostanay,Karasu,2010,0.55
+Kostanay,Karasu,2011,1.97
+Kostanay,Karasu,2012,0.59
+Kostanay,Karasu,2013,1.187
+Kostanay,Karasu,2014,1.157
+Kostanay,Karasu,2015,1.161
+Kostanay,Karasu,2016,1.169
+Kostanay,Karasu,2017,1.23
+Kostanay,Karasu,2018,1.334
+Kostanay,Karasu,2019,0.694
+Kostanay,Karasu,2020,1.19
+Kostanay,Karasu,2021,0.77
+Kostanay,Karasu,2022,1.55
+Kostanay,Karasu,2023,1.13
+Kostanay,Karasu,2024,1.43
+Kostanay,Karasu,2025,1.7
+Kostanay,Kostanay,1990,1.67
+Kostanay,Kostanay,1991,0.41
+Kostanay,Kostanay,1992,1.82
+Kostanay,Kostanay,1993,0.94
+Kostanay,Kostanay,1994,1.46
+Kostanay,Kostanay,1995,0.48
+Kostanay,Kostanay,1996,1.08
+Kostanay,Kostanay,1997,1.51
+Kostanay,Kostanay,1998,0.54
+Kostanay,Kostanay,1999,1.87
+Kostanay,Kostanay,2000,1.6
+Kostanay,Kostanay,2001,1.28
+Kostanay,Kostanay,2002,1.32
+Kostanay,Kostanay,2003,1.22
+Kostanay,Kostanay,2004,0.9
+Kostanay,Kostanay,2005,1.15
+Kostanay,Kostanay,2006,1.91
+Kostanay,Kostanay,2007,1.73
+Kostanay,Kostanay,2008,1.2
+Kostanay,Kostanay,2009,1.4
+Kostanay,Kostanay,2010,0.82
+Kostanay,Kostanay,2011,2.21
+Kostanay,Kostanay,2012,0.85
+Kostanay,Kostanay,2013,1.0
+Kostanay,Kostanay,2014,1.198
+Kostanay,Kostanay,2015,1.478
+Kostanay,Kostanay,2016,1.297
+Kostanay,Kostanay,2017,1.37
+Kostanay,Kostanay,2018,1.349
+Kostanay,Kostanay,2019,0.941
+Kostanay,Kostanay,2020,1.2
+Kostanay,Kostanay,2021,1.07
+Kostanay,Kostanay,2022,1.42
+Kostanay,Kostanay,2023,1.41
+Kostanay,Kostanay,2024,1.32
+Kostanay,Kostanay,2025,1.61
+Kostanay,Kostanay city,1997,1.07
+Kostanay,Kostanay city,1998,0.27
+Kostanay,Kostanay city,1999,0.27
+Kostanay,Kostanay city,2000,0.76
+Kostanay,Kostanay city,2001,0.59
+Kostanay,Kostanay city,2002,0.48
+Kostanay,Kostanay city,2003,0.78
+Kostanay,Kostanay city,2006,0.91
+Kostanay,Kostanay city,2007,1.1
+Kostanay,Kostanay city,2009,1.32
+Kostanay,Kostanay city,2010,0.35
+Kostanay,Kostanay city,2011,1.98
+Kostanay,Kostanay city,2012,0.4
+Kostanay,Kostanay city,2013,0.744
+Kostanay,Kostanay city,2014,1.375
+Kostanay,Kostanay city,2015,1.297
+Kostanay,Kostanay city,2016,1.328
+Kostanay,Kostanay city,2017,1.53
+Kostanay,Kostanay city,2018,1.295
+Kostanay,Kostanay city,2019,0.722
+Kostanay,Kostanay city,2020,0.85
+Kostanay,Kostanay city,2021,0.63
+Kostanay,Kostanay city,2022,1.33
+Kostanay,Kostanay city,2023,1.36
+Kostanay,Kostanay city,2024,1.16
+Kostanay,Kostanay city,2025,1.47
+Kostanay,Lisakov c.a.,1990,1.22
+Kostanay,Lisakov c.a.,1991,0.25
+Kostanay,Lisakov c.a.,1992,1.22
+Kostanay,Lisakov c.a.,1993,0.68
+Kostanay,Lisakov c.a.,1994,0.76
+Kostanay,Lisakov c.a.,1995,0.2
+Kostanay,Lisakov c.a.,1996,0.39
+Kostanay,Lisakov c.a.,2022,0.66
+Kostanay,Lisakov c.a.,2023,0.7
+Kostanay,Lisakov c.a.,2024,1.75
+Kostanay,Lisakov c.a.,2025,1.14
+Kostanay,Mendykara,1990,1.59
+Kostanay,Mendykara,1991,0.43
+Kostanay,Mendykara,1992,1.42
+Kostanay,Mendykara,1993,0.76
+Kostanay,Mendykara,1994,1.02
+Kostanay,Mendykara,1995,0.63
+Kostanay,Mendykara,1996,0.99
+Kostanay,Mendykara,1997,1.41
+Kostanay,Mendykara,1998,0.52
+Kostanay,Mendykara,1999,1.69
+Kostanay,Mendykara,2000,1.25
+Kostanay,Mendykara,2001,1.26
+Kostanay,Mendykara,2002,1.31
+Kostanay,Mendykara,2003,1.21
+Kostanay,Mendykara,2004,0.81
+Kostanay,Mendykara,2005,1.11
+Kostanay,Mendykara,2006,1.61
+Kostanay,Mendykara,2007,1.59
+Kostanay,Mendykara,2008,1.45
+Kostanay,Mendykara,2009,1.52
+Kostanay,Mendykara,2010,1.14
+Kostanay,Mendykara,2011,1.98
+Kostanay,Mendykara,2012,0.89
+Kostanay,Mendykara,2013,1.074
+Kostanay,Mendykara,2014,1.099
+Kostanay,Mendykara,2015,1.293
+Kostanay,Mendykara,2016,1.222
+Kostanay,Mendykara,2017,1.4
+Kostanay,Mendykara,2018,1.407
+Kostanay,Mendykara,2019,1.186
+Kostanay,Mendykara,2020,1.31
+Kostanay,Mendykara,2021,1.12
+Kostanay,Mendykara,2022,1.47
+Kostanay,Mendykara,2023,1.18
+Kostanay,Mendykara,2024,1.69
+Kostanay,Mendykara,2025,2.13
+Kostanay,Naurzum,1990,1.36
+Kostanay,Naurzum,1991,0.33
+Kostanay,Naurzum,1992,1.11
+Kostanay,Naurzum,1993,0.84
+Kostanay,Naurzum,1994,0.71
+Kostanay,Naurzum,1995,0.26
+Kostanay,Naurzum,1996,0.38
+Kostanay,Naurzum,1997,0.73
+Kostanay,Naurzum,1998,0.28
+Kostanay,Naurzum,1999,1.18
+Kostanay,Naurzum,2000,0.9
+Kostanay,Naurzum,2001,1.07
+Kostanay,Naurzum,2002,1.1
+Kostanay,Naurzum,2003,0.97
+Kostanay,Naurzum,2004,0.66
+Kostanay,Naurzum,2005,0.82
+Kostanay,Naurzum,2006,0.48
+Kostanay,Naurzum,2007,1.29
+Kostanay,Naurzum,2008,0.92
+Kostanay,Naurzum,2009,0.6
+Kostanay,Naurzum,2010,0.48
+Kostanay,Naurzum,2011,1.11
+Kostanay,Naurzum,2012,0.29
+Kostanay,Naurzum,2013,0.72
+Kostanay,Naurzum,2014,0.603
+Kostanay,Naurzum,2015,0.781
+Kostanay,Naurzum,2016,0.752
+Kostanay,Naurzum,2017,0.85
+Kostanay,Naurzum,2018,0.747
+Kostanay,Naurzum,2019,0.29
+Kostanay,Naurzum,2020,0.8
+Kostanay,Naurzum,2021,0.35
+Kostanay,Naurzum,2022,0.97
+Kostanay,Naurzum,2023,0.71
+Kostanay,Naurzum,2024,0.84
+Kostanay,Naurzum,2025,0.91
+Kostanay,Rudny c.a.,2003,0.61
+Kostanay,Rudny c.a.,2004,0.47
+Kostanay,Rudny c.a.,2005,0.33
+Kostanay,Rudny c.a.,2006,0.74
+Kostanay,Rudny c.a.,2011,1.23
+Kostanay,Rudny c.a.,2013,0.53
+Kostanay,Rudny c.a.,2014,0.15
+Kostanay,Rudny c.a.,2020,0.34
+Kostanay,Sarykol,1990,1.55
+Kostanay,Sarykol,1991,0.62
+Kostanay,Sarykol,1992,1.6
+Kostanay,Sarykol,1993,0.92
+Kostanay,Sarykol,1994,1.05
+Kostanay,Sarykol,1995,0.48
+Kostanay,Sarykol,1996,1.05
+Kostanay,Sarykol,1997,1.02
+Kostanay,Sarykol,1998,0.53
+Kostanay,Sarykol,1999,1.72
+Kostanay,Sarykol,2000,1.07
+Kostanay,Sarykol,2001,1.24
+Kostanay,Sarykol,2002,1.21
+Kostanay,Sarykol,2003,1.09
+Kostanay,Sarykol,2004,0.85
+Kostanay,Sarykol,2005,1.25
+Kostanay,Sarykol,2006,1.76
+Kostanay,Sarykol,2007,1.76
+Kostanay,Sarykol,2008,1.37
+Kostanay,Sarykol,2009,1.49
+Kostanay,Sarykol,2010,0.74
+Kostanay,Sarykol,2011,2.16
+Kostanay,Sarykol,2012,0.64
+Kostanay,Sarykol,2013,1.189
+Kostanay,Sarykol,2014,1.237
+Kostanay,Sarykol,2015,1.457
+Kostanay,Sarykol,2016,1.221
+Kostanay,Sarykol,2017,1.34
+Kostanay,Sarykol,2018,1.331
+Kostanay,Sarykol,2019,1.212
+Kostanay,Sarykol,2020,1.42
+Kostanay,Sarykol,2021,1.21
+Kostanay,Sarykol,2022,2.15
+Kostanay,Sarykol,2023,1.33
+Kostanay,Sarykol,2024,1.86
+Kostanay,Sarykol,2025,2.16
+Kostanay,Uzunkol,1990,1.49
+Kostanay,Uzunkol,1991,0.42
+Kostanay,Uzunkol,1992,1.22
+Kostanay,Uzunkol,1993,0.7
+Kostanay,Uzunkol,1994,0.82
+Kostanay,Uzunkol,1995,0.59
+Kostanay,Uzunkol,1996,0.66
+Kostanay,Uzunkol,1997,1.07
+Kostanay,Uzunkol,1998,0.66
+Kostanay,Uzunkol,1999,1.46
+Kostanay,Uzunkol,2000,1.19
+Kostanay,Uzunkol,2001,1.32
+Kostanay,Uzunkol,2002,1.39
+Kostanay,Uzunkol,2003,1.08
+Kostanay,Uzunkol,2004,0.86
+Kostanay,Uzunkol,2005,1.13
+Kostanay,Uzunkol,2006,1.57
+Kostanay,Uzunkol,2007,1.73
+Kostanay,Uzunkol,2008,1.42
+Kostanay,Uzunkol,2009,1.54
+Kostanay,Uzunkol,2010,0.79
+Kostanay,Uzunkol,2011,2.06
+Kostanay,Uzunkol,2012,0.92
+Kostanay,Uzunkol,2013,1.077
+Kostanay,Uzunkol,2014,0.855
+Kostanay,Uzunkol,2015,1.358
+Kostanay,Uzunkol,2016,1.062
+Kostanay,Uzunkol,2017,1.21
+Kostanay,Uzunkol,2018,1.441
+Kostanay,Uzunkol,2019,1.221
+Kostanay,Uzunkol,2020,1.15
+Kostanay,Uzunkol,2021,1.18
+Kostanay,Uzunkol,2022,1.88
+Kostanay,Uzunkol,2023,1.34
+Kostanay,Uzunkol,2024,1.8
+Kostanay,Uzunkol,2025,2.28
+Kostanay,Zhangeldin,1991,0.42
+Kostanay,Zhangeldin,1992,1.1
+Kostanay,Zhangeldin,1993,0.95
+Kostanay,Zhangeldin,1994,0.6
+Kostanay,Zhangeldin,1995,0.16
+Kostanay,Zhangeldin,1996,0.25
+Kostanay,Zhangeldin,1997,0.59
+Kostanay,Zhangeldin,1998,0.11
+Kostanay,Zhangeldin,1999,0.75
+Kostanay,Zhangeldin,2000,0.2
+Kostanay,Zhangeldin,2001,0.65
+Kostanay,Zhangeldin,2002,0.7
+Kostanay,Zhangeldin,2003,0.73
+Kostanay,Zhangeldin,2004,0.65
+Kostanay,Zhangeldin,2005,0.7
+Kostanay,Zhangeldin,2006,0.47
+Kostanay,Zhangeldin,2007,0.65
+Kostanay,Zhangeldin,2008,0.7
+Kostanay,Zhangeldin,2009,0.5
+Kostanay,Zhangeldin,2010,0.42
+Kostanay,Zhangeldin,2011,1.25
+Kostanay,Zhangeldin,2012,0.38
+Kostanay,Zhangeldin,2013,0.898
+Kostanay,Zhangeldin,2014,0.678
+Kostanay,Zhangeldin,2015,0.749
+Kostanay,Zhangeldin,2016,0.807
+Kostanay,Zhangeldin,2017,0.81
+Kostanay,Zhangeldin,2018,0.734
+Kostanay,Zhangeldin,2019,0.256
+Kostanay,Zhangeldin,2020,0.83
+Kostanay,Zhangeldin,2021,0.28
+Kostanay,Zhangeldin,2022,0.85
+Kostanay,Zhangeldin,2023,0.46
+Kostanay,Zhangeldin,2024,0.77
+Kostanay,Zhangeldin,2025,0.66
+Kostanay,Zhitikara,1990,0.96
+Kostanay,Zhitikara,1991,0.23
+Kostanay,Zhitikara,1992,1.55
+Kostanay,Zhitikara,1993,0.39
+Kostanay,Zhitikara,1994,1.03
+Kostanay,Zhitikara,1995,0.35
+Kostanay,Zhitikara,1996,0.55
+Kostanay,Zhitikara,1997,0.87
+Kostanay,Zhitikara,1998,0.29
+Kostanay,Zhitikara,1999,1.29
+Kostanay,Zhitikara,2000,0.91
+Kostanay,Zhitikara,2001,0.91
+Kostanay,Zhitikara,2002,0.84
+Kostanay,Zhitikara,2003,0.87
+Kostanay,Zhitikara,2004,0.68
+Kostanay,Zhitikara,2005,0.7
+Kostanay,Zhitikara,2006,0.92
+Kostanay,Zhitikara,2007,1.08
+Kostanay,Zhitikara,2008,0.77
+Kostanay,Zhitikara,2009,0.74
+Kostanay,Zhitikara,2010,0.56
+Kostanay,Zhitikara,2011,1.18
+Kostanay,Zhitikara,2012,0.28
+Kostanay,Zhitikara,2013,0.495
+Kostanay,Zhitikara,2014,0.523
+Kostanay,Zhitikara,2015,0.659
+Kostanay,Zhitikara,2016,0.717
+Kostanay,Zhitikara,2017,0.94
+Kostanay,Zhitikara,2018,0.662
+Kostanay,Zhitikara,2019,0.264
+Kostanay,Zhitikara,2020,0.44
+Kostanay,Zhitikara,2021,0.28
+Kostanay,Zhitikara,2022,0.81
+Kostanay,Zhitikara,2023,0.81
+Kostanay,Zhitikara,2024,0.91
+Kostanay,Zhitikara,2025,1.28
+North Kazakhstan,Akkayin district,1990,1.151
+North Kazakhstan,Akkayin district,1991,0.664
+North Kazakhstan,Akkayin district,1992,2.057
+North Kazakhstan,Akkayin district,1993,1.167
+North Kazakhstan,Akkayin district,1994,0.843
+North Kazakhstan,Akkayin district,1995,0.724
+North Kazakhstan,Akkayin district,1996,1.191
+North Kazakhstan,Akkayin district,1997,1.229
+North Kazakhstan,Akkayin district,1998,0.867
+North Kazakhstan,Akkayin district,1999,1.611
+North Kazakhstan,Akkayin district,2000,1.118
+North Kazakhstan,Akkayin district,2001,1.979
+North Kazakhstan,Akkayin district,2002,1.282
+North Kazakhstan,Akkayin district,2003,1.154
+North Kazakhstan,Akkayin district,2004,0.926
+North Kazakhstan,Akkayin district,2005,1.304
+North Kazakhstan,Akkayin district,2006,1.529
+North Kazakhstan,Akkayin district,2007,1.551
+North Kazakhstan,Akkayin district,2008,1.384
+North Kazakhstan,Akkayin district,2009,1.754
+North Kazakhstan,Akkayin district,2010,1.055
+North Kazakhstan,Akkayin district,2011,2.159
+North Kazakhstan,Akkayin district,2012,1.403
+North Kazakhstan,Akkayin district,2013,1.285
+North Kazakhstan,Akkayin district,2014,1.306
+North Kazakhstan,Akkayin district,2015,1.817
+North Kazakhstan,Akkayin district,2016,1.821
+North Kazakhstan,Akkayin district,2017,1.973
+North Kazakhstan,Akkayin district,2018,1.694
+North Kazakhstan,Akkayin district,2019,1.635
+North Kazakhstan,Akkayin district,2020,1.608
+North Kazakhstan,Akkayin district,2021,1.564
+North Kazakhstan,Akkayin district,2022,1.62
+North Kazakhstan,Akkayin district,2023,1.384
+North Kazakhstan,Akkayin district,2024,2.31
+North Kazakhstan,Akkayin district,2025,2.59
+North Kazakhstan,Akzhar district,1990,0.921
+North Kazakhstan,Akzhar district,1991,0.311
+North Kazakhstan,Akzhar district,1992,0.817
+North Kazakhstan,Akzhar district,1993,1.352
+North Kazakhstan,Akzhar district,1994,0.816
+North Kazakhstan,Akzhar district,1995,0.697
+North Kazakhstan,Akzhar district,1996,1.095
+North Kazakhstan,Akzhar district,1997,0.806
+North Kazakhstan,Akzhar district,1998,0.625
+North Kazakhstan,Akzhar district,1999,0.693
+North Kazakhstan,Akzhar district,2000,0.532
+North Kazakhstan,Akzhar district,2001,1.074
+North Kazakhstan,Akzhar district,2002,0.756
+North Kazakhstan,Akzhar district,2003,0.66
+North Kazakhstan,Akzhar district,2004,0.893
+North Kazakhstan,Akzhar district,2005,0.959
+North Kazakhstan,Akzhar district,2006,1.225
+North Kazakhstan,Akzhar district,2007,1.393
+North Kazakhstan,Akzhar district,2008,0.551
+North Kazakhstan,Akzhar district,2009,1.297
+North Kazakhstan,Akzhar district,2010,1.194
+North Kazakhstan,Akzhar district,2011,1.581
+North Kazakhstan,Akzhar district,2012,0.764
+North Kazakhstan,Akzhar district,2013,0.873
+North Kazakhstan,Akzhar district,2014,1.295
+North Kazakhstan,Akzhar district,2015,1.496
+North Kazakhstan,Akzhar district,2016,1.316
+North Kazakhstan,Akzhar district,2017,1.26
+North Kazakhstan,Akzhar district,2018,1.409
+North Kazakhstan,Akzhar district,2019,1.242
+North Kazakhstan,Akzhar district,2020,1.315
+North Kazakhstan,Akzhar district,2021,1.183
+North Kazakhstan,Akzhar district,2022,0.98
+North Kazakhstan,Akzhar district,2023,0.567
+North Kazakhstan,Akzhar district,2024,1.59
+North Kazakhstan,Akzhar district,2025,1.55
+North Kazakhstan,Ayyrtau district,1990,1.492
+North Kazakhstan,Ayyrtau district,1991,0.543
+North Kazakhstan,Ayyrtau district,1992,1.741
+North Kazakhstan,Ayyrtau district,1993,0.897
+North Kazakhstan,Ayyrtau district,1994,0.951
+North Kazakhstan,Ayyrtau district,1995,0.801
+North Kazakhstan,Ayyrtau district,1996,0.819
+North Kazakhstan,Ayyrtau district,1997,1.064
+North Kazakhstan,Ayyrtau district,1998,0.677
+North Kazakhstan,Ayyrtau district,1999,1.484
+North Kazakhstan,Ayyrtau district,2000,0.771
+North Kazakhstan,Ayyrtau district,2001,1.059
+North Kazakhstan,Ayyrtau district,2002,1.017
+North Kazakhstan,Ayyrtau district,2003,0.908
+North Kazakhstan,Ayyrtau district,2004,0.823
+North Kazakhstan,Ayyrtau district,2005,1.025
+North Kazakhstan,Ayyrtau district,2006,1.474
+North Kazakhstan,Ayyrtau district,2007,1.46
+North Kazakhstan,Ayyrtau district,2008,1.301
+North Kazakhstan,Ayyrtau district,2009,1.409
+North Kazakhstan,Ayyrtau district,2010,0.915
+North Kazakhstan,Ayyrtau district,2011,2.299
+North Kazakhstan,Ayyrtau district,2012,1.547
+North Kazakhstan,Ayyrtau district,2013,1.26
+North Kazakhstan,Ayyrtau district,2014,1.377
+North Kazakhstan,Ayyrtau district,2015,1.48
+North Kazakhstan,Ayyrtau district,2016,1.411
+North Kazakhstan,Ayyrtau district,2017,1.677
+North Kazakhstan,Ayyrtau district,2018,1.314
+North Kazakhstan,Ayyrtau district,2019,1.271
+North Kazakhstan,Ayyrtau district,2020,1.347
+North Kazakhstan,Ayyrtau district,2021,1.005
+North Kazakhstan,Ayyrtau district,2022,1.57
+North Kazakhstan,Ayyrtau district,2023,1.213
+North Kazakhstan,Ayyrtau district,2024,1.79
+North Kazakhstan,Ayyrtau district,2025,2.17
+North Kazakhstan,Esil district,1990,1.452
+North Kazakhstan,Esil district,1991,0.519
+North Kazakhstan,Esil district,1992,2.09
+North Kazakhstan,Esil district,1993,1.2
+North Kazakhstan,Esil district,1994,0.956
+North Kazakhstan,Esil district,1995,0.795
+North Kazakhstan,Esil district,1996,0.925
+North Kazakhstan,Esil district,1997,1.422
+North Kazakhstan,Esil district,1998,0.769
+North Kazakhstan,Esil district,1999,1.597
+North Kazakhstan,Esil district,2000,1.246
+North Kazakhstan,Esil district,2001,1.875
+North Kazakhstan,Esil district,2002,1.5
+North Kazakhstan,Esil district,2003,1.243
+North Kazakhstan,Esil district,2004,1.083
+North Kazakhstan,Esil district,2005,1.087
+North Kazakhstan,Esil district,2006,1.497
+North Kazakhstan,Esil district,2007,1.472
+North Kazakhstan,Esil district,2008,1.302
+North Kazakhstan,Esil district,2009,1.573
+North Kazakhstan,Esil district,2010,0.99
+North Kazakhstan,Esil district,2011,2.312
+North Kazakhstan,Esil district,2012,1.614
+North Kazakhstan,Esil district,2013,1.151
+North Kazakhstan,Esil district,2014,1.241
+North Kazakhstan,Esil district,2015,1.766
+North Kazakhstan,Esil district,2016,1.636
+North Kazakhstan,Esil district,2017,1.803
+North Kazakhstan,Esil district,2018,1.707
+North Kazakhstan,Esil district,2019,1.727
+North Kazakhstan,Esil district,2020,1.811
+North Kazakhstan,Esil district,2021,1.332
+North Kazakhstan,Esil district,2022,1.74
+North Kazakhstan,Esil district,2023,1.76
+North Kazakhstan,Esil district,2024,1.89
+North Kazakhstan,Esil district,2025,2.53
+North Kazakhstan,Kyzylzhar district,1990,1.695
+North Kazakhstan,Kyzylzhar district,1991,1.212
+North Kazakhstan,Kyzylzhar district,1992,2.206
+North Kazakhstan,Kyzylzhar district,1993,1.285
+North Kazakhstan,Kyzylzhar district,1994,1.032
+North Kazakhstan,Kyzylzhar district,1995,1.186
+North Kazakhstan,Kyzylzhar district,1996,1.441
+North Kazakhstan,Kyzylzhar district,1997,2.073
+North Kazakhstan,Kyzylzhar district,1998,1.037
+North Kazakhstan,Kyzylzhar district,1999,1.792
+North Kazakhstan,Kyzylzhar district,2000,1.492
+North Kazakhstan,Kyzylzhar district,2001,2.235
+North Kazakhstan,Kyzylzhar district,2002,1.429
+North Kazakhstan,Kyzylzhar district,2003,1.213
+North Kazakhstan,Kyzylzhar district,2004,1.214
+North Kazakhstan,Kyzylzhar district,2005,1.322
+North Kazakhstan,Kyzylzhar district,2006,1.522
+North Kazakhstan,Kyzylzhar district,2007,1.566
+North Kazakhstan,Kyzylzhar district,2008,1.419
+North Kazakhstan,Kyzylzhar district,2009,1.713
+North Kazakhstan,Kyzylzhar district,2010,1.262
+North Kazakhstan,Kyzylzhar district,2011,2.279
+North Kazakhstan,Kyzylzhar district,2012,1.646
+North Kazakhstan,Kyzylzhar district,2013,1.375
+North Kazakhstan,Kyzylzhar district,2014,1.552
+North Kazakhstan,Kyzylzhar district,2015,1.874
+North Kazakhstan,Kyzylzhar district,2016,1.662
+North Kazakhstan,Kyzylzhar district,2017,1.735
+North Kazakhstan,Kyzylzhar district,2018,1.693
+North Kazakhstan,Kyzylzhar district,2019,1.822
+North Kazakhstan,Kyzylzhar district,2020,1.828
+North Kazakhstan,Kyzylzhar district,2021,1.558
+North Kazakhstan,Kyzylzhar district,2022,2.15
+North Kazakhstan,Kyzylzhar district,2023,1.818
+North Kazakhstan,Kyzylzhar district,2024,2.25
+North Kazakhstan,Kyzylzhar district,2025,2.48
+North Kazakhstan,Magzhan Zhumabaev district,1990,1.292
+North Kazakhstan,Magzhan Zhumabaev district,1991,0.746
+North Kazakhstan,Magzhan Zhumabaev district,1992,2.047
+North Kazakhstan,Magzhan Zhumabaev district,1993,1.538
+North Kazakhstan,Magzhan Zhumabaev district,1994,1.007
+North Kazakhstan,Magzhan Zhumabaev district,1995,1.159
+North Kazakhstan,Magzhan Zhumabaev district,1996,0.985
+North Kazakhstan,Magzhan Zhumabaev district,1997,1.31
+North Kazakhstan,Magzhan Zhumabaev district,1998,1.013
+North Kazakhstan,Magzhan Zhumabaev district,1999,1.203
+North Kazakhstan,Magzhan Zhumabaev district,2000,1.09
+North Kazakhstan,Magzhan Zhumabaev district,2001,1.867
+North Kazakhstan,Magzhan Zhumabaev district,2002,1.251
+North Kazakhstan,Magzhan Zhumabaev district,2003,1.018
+North Kazakhstan,Magzhan Zhumabaev district,2004,0.989
+North Kazakhstan,Magzhan Zhumabaev district,2005,1.197
+North Kazakhstan,Magzhan Zhumabaev district,2006,1.361
+North Kazakhstan,Magzhan Zhumabaev district,2007,1.277
+North Kazakhstan,Magzhan Zhumabaev district,2008,1.483
+North Kazakhstan,Magzhan Zhumabaev district,2009,1.713
+North Kazakhstan,Magzhan Zhumabaev district,2010,1.175
+North Kazakhstan,Magzhan Zhumabaev district,2011,2.19
+North Kazakhstan,Magzhan Zhumabaev district,2012,1.368
+North Kazakhstan,Magzhan Zhumabaev district,2013,1.516
+North Kazakhstan,Magzhan Zhumabaev district,2014,1.587
+North Kazakhstan,Magzhan Zhumabaev district,2015,1.825
+North Kazakhstan,Magzhan Zhumabaev district,2016,1.736
+North Kazakhstan,Magzhan Zhumabaev district,2017,1.99
+North Kazakhstan,Magzhan Zhumabaev district,2018,1.67
+North Kazakhstan,Magzhan Zhumabaev district,2019,1.343
+North Kazakhstan,Magzhan Zhumabaev district,2020,1.402
+North Kazakhstan,Magzhan Zhumabaev district,2021,1.302
+North Kazakhstan,Magzhan Zhumabaev district,2022,1.11
+North Kazakhstan,Magzhan Zhumabaev district,2023,1.296
+North Kazakhstan,Magzhan Zhumabaev district,2024,1.93
+North Kazakhstan,Magzhan Zhumabaev district,2025,2.3
+North Kazakhstan,Mamlut district,1990,1.42
+North Kazakhstan,Mamlut district,1991,0.902
+North Kazakhstan,Mamlut district,1992,2.187
+North Kazakhstan,Mamlut district,1993,1.179
+North Kazakhstan,Mamlut district,1994,1.081
+North Kazakhstan,Mamlut district,1995,1.078
+North Kazakhstan,Mamlut district,1996,1.13
+North Kazakhstan,Mamlut district,1997,1.998
+North Kazakhstan,Mamlut district,1998,0.723
+North Kazakhstan,Mamlut district,1999,1.789
+North Kazakhstan,Mamlut district,2000,1.467
+North Kazakhstan,Mamlut district,2001,1.959
+North Kazakhstan,Mamlut district,2002,1.342
+North Kazakhstan,Mamlut district,2003,1.15
+North Kazakhstan,Mamlut district,2004,1.193
+North Kazakhstan,Mamlut district,2005,1.075
+North Kazakhstan,Mamlut district,2006,1.404
+North Kazakhstan,Mamlut district,2007,1.43
+North Kazakhstan,Mamlut district,2008,1.348
+North Kazakhstan,Mamlut district,2009,1.575
+North Kazakhstan,Mamlut district,2010,1.252
+North Kazakhstan,Mamlut district,2011,2.101
+North Kazakhstan,Mamlut district,2012,1.595
+North Kazakhstan,Mamlut district,2013,1.12
+North Kazakhstan,Mamlut district,2014,1.24
+North Kazakhstan,Mamlut district,2015,1.586
+North Kazakhstan,Mamlut district,2016,1.424
+North Kazakhstan,Mamlut district,2017,1.74
+North Kazakhstan,Mamlut district,2018,1.463
+North Kazakhstan,Mamlut district,2019,1.77
+North Kazakhstan,Mamlut district,2020,1.787
+North Kazakhstan,Mamlut district,2021,1.389
+North Kazakhstan,Mamlut district,2022,2.19
+North Kazakhstan,Mamlut district,2023,1.633
+North Kazakhstan,Mamlut district,2024,2.09
+North Kazakhstan,Mamlut district,2025,2.47
+North Kazakhstan,Petropavlovsk city,1994,1.04
+North Kazakhstan,Petropavlovsk city,1995,0.807
+North Kazakhstan,Petropavlovsk city,1996,1.525
+North Kazakhstan,Petropavlovsk city,1997,1.847
+North Kazakhstan,Petropavlovsk city,1998,0.521
+North Kazakhstan,Petropavlovsk city,2000,1.557
+North Kazakhstan,Petropavlovsk city,2002,0.939
+North Kazakhstan,Petropavlovsk city,2003,0.7
+North Kazakhstan,Petropavlovsk city,2004,0.48
+North Kazakhstan,Petropavlovsk city,2005,1.447
+North Kazakhstan,Petropavlovsk city,2006,1.0
+North Kazakhstan,Petropavlovsk city,2023,2.995
+North Kazakhstan,Petropavlovsk city,2024,2.19
+North Kazakhstan,Shal akyna district,1990,1.472
+North Kazakhstan,Shal akyna district,1991,0.499
+North Kazakhstan,Shal akyna district,1992,2.182
+North Kazakhstan,Shal akyna district,1993,1.064
+North Kazakhstan,Shal akyna district,1994,0.793
+North Kazakhstan,Shal akyna district,1995,0.594
+North Kazakhstan,Shal akyna district,1996,0.76
+North Kazakhstan,Shal akyna district,1997,1.283
+North Kazakhstan,Shal akyna district,1998,0.67
+North Kazakhstan,Shal akyna district,1999,1.647
+North Kazakhstan,Shal akyna district,2000,0.784
+North Kazakhstan,Shal akyna district,2001,1.151
+North Kazakhstan,Shal akyna district,2002,1.126
+North Kazakhstan,Shal akyna district,2003,1.146
+North Kazakhstan,Shal akyna district,2004,0.989
+North Kazakhstan,Shal akyna district,2005,1.047
+North Kazakhstan,Shal akyna district,2006,1.433
+North Kazakhstan,Shal akyna district,2007,1.689
+North Kazakhstan,Shal akyna district,2008,1.141
+North Kazakhstan,Shal akyna district,2009,1.309
+North Kazakhstan,Shal akyna district,2010,0.887
+North Kazakhstan,Shal akyna district,2011,1.91
+North Kazakhstan,Shal akyna district,2012,0.829
+North Kazakhstan,Shal akyna district,2013,0.908
+North Kazakhstan,Shal akyna district,2014,0.963
+North Kazakhstan,Shal akyna district,2015,1.317
+North Kazakhstan,Shal akyna district,2016,1.413
+North Kazakhstan,Shal akyna district,2017,1.592
+North Kazakhstan,Shal akyna district,2018,1.422
+North Kazakhstan,Shal akyna district,2019,1.411
+North Kazakhstan,Shal akyna district,2020,1.545
+North Kazakhstan,Shal akyna district,2021,1.181
+North Kazakhstan,Shal akyna district,2022,1.7
+North Kazakhstan,Shal akyna district,2023,1.012
+North Kazakhstan,Shal akyna district,2024,1.96
+North Kazakhstan,Shal akyna district,2025,1.98
+North Kazakhstan,Taiynsha district,1990,0.931
+North Kazakhstan,Taiynsha district,1991,0.37
+North Kazakhstan,Taiynsha district,1992,1.06
+North Kazakhstan,Taiynsha district,1993,1.036
+North Kazakhstan,Taiynsha district,1994,0.939
+North Kazakhstan,Taiynsha district,1995,0.766
+North Kazakhstan,Taiynsha district,1996,0.784
+North Kazakhstan,Taiynsha district,1997,0.71
+North Kazakhstan,Taiynsha district,1998,0.559
+North Kazakhstan,Taiynsha district,1999,1.224
+North Kazakhstan,Taiynsha district,2000,0.557
+North Kazakhstan,Taiynsha district,2001,1.137
+North Kazakhstan,Taiynsha district,2002,1.139
+North Kazakhstan,Taiynsha district,2003,0.92
+North Kazakhstan,Taiynsha district,2004,0.9
+North Kazakhstan,Taiynsha district,2005,1.25
+North Kazakhstan,Taiynsha district,2006,1.428
+North Kazakhstan,Taiynsha district,2007,1.5
+North Kazakhstan,Taiynsha district,2008,1.237
+North Kazakhstan,Taiynsha district,2009,1.383
+North Kazakhstan,Taiynsha district,2010,0.933
+North Kazakhstan,Taiynsha district,2011,1.906
+North Kazakhstan,Taiynsha district,2012,0.948
+North Kazakhstan,Taiynsha district,2013,1.245
+North Kazakhstan,Taiynsha district,2014,1.266
+North Kazakhstan,Taiynsha district,2015,1.279
+North Kazakhstan,Taiynsha district,2016,1.18
+North Kazakhstan,Taiynsha district,2017,1.461
+North Kazakhstan,Taiynsha district,2018,1.389
+North Kazakhstan,Taiynsha district,2019,1.415
+North Kazakhstan,Taiynsha district,2020,1.236
+North Kazakhstan,Taiynsha district,2021,1.012
+North Kazakhstan,Taiynsha district,2022,1.16
+North Kazakhstan,Taiynsha district,2023,0.84
+North Kazakhstan,Taiynsha district,2024,2.03
+North Kazakhstan,Taiynsha district,2025,1.93
+North Kazakhstan,Timiryazev district,1990,1.56
+North Kazakhstan,Timiryazev district,1991,0.703
+North Kazakhstan,Timiryazev district,1992,2.432
+North Kazakhstan,Timiryazev district,1993,1.089
+North Kazakhstan,Timiryazev district,1994,0.897
+North Kazakhstan,Timiryazev district,1995,0.618
+North Kazakhstan,Timiryazev district,1996,1.042
+North Kazakhstan,Timiryazev district,1997,1.351
+North Kazakhstan,Timiryazev district,1998,0.546
+North Kazakhstan,Timiryazev district,1999,1.476
+North Kazakhstan,Timiryazev district,2000,0.921
+North Kazakhstan,Timiryazev district,2001,1.416
+North Kazakhstan,Timiryazev district,2002,0.919
+North Kazakhstan,Timiryazev district,2003,0.797
+North Kazakhstan,Timiryazev district,2004,0.873
+North Kazakhstan,Timiryazev district,2005,0.878
+North Kazakhstan,Timiryazev district,2006,1.48
+North Kazakhstan,Timiryazev district,2007,1.6
+North Kazakhstan,Timiryazev district,2008,1.273
+North Kazakhstan,Timiryazev district,2009,1.44
+North Kazakhstan,Timiryazev district,2010,0.76
+North Kazakhstan,Timiryazev district,2011,2.547
+North Kazakhstan,Timiryazev district,2012,0.924
+North Kazakhstan,Timiryazev district,2013,0.944
+North Kazakhstan,Timiryazev district,2014,1.15
+North Kazakhstan,Timiryazev district,2015,1.439
+North Kazakhstan,Timiryazev district,2016,1.38
+North Kazakhstan,Timiryazev district,2017,1.73
+North Kazakhstan,Timiryazev district,2018,1.546
+North Kazakhstan,Timiryazev district,2019,1.179
+North Kazakhstan,Timiryazev district,2020,1.438
+North Kazakhstan,Timiryazev district,2021,0.878
+North Kazakhstan,Timiryazev district,2022,1.6
+North Kazakhstan,Timiryazev district,2023,1.039
+North Kazakhstan,Timiryazev district,2024,1.96
+North Kazakhstan,Timiryazev district,2025,2.21
+North Kazakhstan,Ualikhanov district,1990,0.948
+North Kazakhstan,Ualikhanov district,1991,0.359
+North Kazakhstan,Ualikhanov district,1992,0.888
+North Kazakhstan,Ualikhanov district,1993,1.462
+North Kazakhstan,Ualikhanov district,1994,0.803
+North Kazakhstan,Ualikhanov district,1995,0.707
+North Kazakhstan,Ualikhanov district,1996,0.682
+North Kazakhstan,Ualikhanov district,1997,0.383
+North Kazakhstan,Ualikhanov district,1998,0.291
+North Kazakhstan,Ualikhanov district,1999,0.515
+North Kazakhstan,Ualikhanov district,2000,0.664
+North Kazakhstan,Ualikhanov district,2001,1.051
+North Kazakhstan,Ualikhanov district,2002,0.646
+North Kazakhstan,Ualikhanov district,2003,0.562
+North Kazakhstan,Ualikhanov district,2004,0.702
+North Kazakhstan,Ualikhanov district,2005,0.898
+North Kazakhstan,Ualikhanov district,2006,1.177
+North Kazakhstan,Ualikhanov district,2007,1.315
+North Kazakhstan,Ualikhanov district,2008,0.621
+North Kazakhstan,Ualikhanov district,2009,1.282
+North Kazakhstan,Ualikhanov district,2010,0.93
+North Kazakhstan,Ualikhanov district,2011,1.462
+North Kazakhstan,Ualikhanov district,2012,0.717
+North Kazakhstan,Ualikhanov district,2013,1.232
+North Kazakhstan,Ualikhanov district,2014,1.25
+North Kazakhstan,Ualikhanov district,2015,1.513
+North Kazakhstan,Ualikhanov district,2016,1.274
+North Kazakhstan,Ualikhanov district,2017,1.164
+North Kazakhstan,Ualikhanov district,2018,1.527
+North Kazakhstan,Ualikhanov district,2019,1.446
+North Kazakhstan,Ualikhanov district,2020,1.018
+North Kazakhstan,Ualikhanov district,2021,1.165
+North Kazakhstan,Ualikhanov district,2022,1.03
+North Kazakhstan,Ualikhanov district,2023,0.56
+North Kazakhstan,Ualikhanov district,2024,1.39
+North Kazakhstan,Ualikhanov district,2025,1.4
+North Kazakhstan,Zhambyl district,1990,1.391
+North Kazakhstan,Zhambyl district,1991,0.437
+North Kazakhstan,Zhambyl district,1992,1.769
+North Kazakhstan,Zhambyl district,1993,0.873
+North Kazakhstan,Zhambyl district,1994,0.675
+North Kazakhstan,Zhambyl district,1995,0.493
+North Kazakhstan,Zhambyl district,1996,0.692
+North Kazakhstan,Zhambyl district,1997,1.264
+North Kazakhstan,Zhambyl district,1998,0.533
+North Kazakhstan,Zhambyl district,1999,1.41
+North Kazakhstan,Zhambyl district,2000,1.05
+North Kazakhstan,Zhambyl district,2001,1.326
+North Kazakhstan,Zhambyl district,2002,0.961
+North Kazakhstan,Zhambyl district,2003,0.768
+North Kazakhstan,Zhambyl district,2004,0.825
+North Kazakhstan,Zhambyl district,2005,0.994
+North Kazakhstan,Zhambyl district,2006,1.37
+North Kazakhstan,Zhambyl district,2007,1.475
+North Kazakhstan,Zhambyl district,2008,1.37
+North Kazakhstan,Zhambyl district,2009,1.365
+North Kazakhstan,Zhambyl district,2010,0.754
+North Kazakhstan,Zhambyl district,2011,1.941
+North Kazakhstan,Zhambyl district,2012,1.272
+North Kazakhstan,Zhambyl district,2013,1.101
+North Kazakhstan,Zhambyl district,2014,1.321
+North Kazakhstan,Zhambyl district,2015,1.726
+North Kazakhstan,Zhambyl district,2016,1.743
+North Kazakhstan,Zhambyl district,2017,1.884
+North Kazakhstan,Zhambyl district,2018,1.979
+North Kazakhstan,Zhambyl district,2019,1.544
+North Kazakhstan,Zhambyl district,2020,1.429
+North Kazakhstan,Zhambyl district,2021,1.069
+North Kazakhstan,Zhambyl district,2022,1.82
+North Kazakhstan,Zhambyl district,2023,1.318
+North Kazakhstan,Zhambyl district,2024,1.91
+North Kazakhstan,Zhambyl district,2025,2.13
+North Kazakhstan,district named after Gabit Musrepov,1990,1.422
+North Kazakhstan,district named after Gabit Musrepov,1991,0.641
+North Kazakhstan,district named after Gabit Musrepov,1992,1.753
+North Kazakhstan,district named after Gabit Musrepov,1993,0.69
+North Kazakhstan,district named after Gabit Musrepov,1994,0.999
+North Kazakhstan,district named after Gabit Musrepov,1995,0.74
+North Kazakhstan,district named after Gabit Musrepov,1996,0.802
+North Kazakhstan,district named after Gabit Musrepov,1997,1.195
+North Kazakhstan,district named after Gabit Musrepov,1998,0.695
+North Kazakhstan,district named after Gabit Musrepov,1999,1.424
+North Kazakhstan,district named after Gabit Musrepov,2000,0.743
+North Kazakhstan,district named after Gabit Musrepov,2001,1.172
+North Kazakhstan,district named after Gabit Musrepov,2002,0.995
+North Kazakhstan,district named after Gabit Musrepov,2003,1.125
+North Kazakhstan,district named after Gabit Musrepov,2004,0.918
+North Kazakhstan,district named after Gabit Musrepov,2005,1.088
+North Kazakhstan,district named after Gabit Musrepov,2006,1.579
+North Kazakhstan,district named after Gabit Musrepov,2007,1.611
+North Kazakhstan,district named after Gabit Musrepov,2008,1.341
+North Kazakhstan,district named after Gabit Musrepov,2009,1.27
+North Kazakhstan,district named after Gabit Musrepov,2010,0.706
+North Kazakhstan,district named after Gabit Musrepov,2011,2.249
+North Kazakhstan,district named after Gabit Musrepov,2012,0.823
+North Kazakhstan,district named after Gabit Musrepov,2013,1.452
+North Kazakhstan,district named after Gabit Musrepov,2014,1.346
+North Kazakhstan,district named after Gabit Musrepov,2015,1.449
+North Kazakhstan,district named after Gabit Musrepov,2016,1.475
+North Kazakhstan,district named after Gabit Musrepov,2017,1.616
+North Kazakhstan,district named after Gabit Musrepov,2018,1.456
+North Kazakhstan,district named after Gabit Musrepov,2019,1.322
+North Kazakhstan,district named after Gabit Musrepov,2020,1.398
+North Kazakhstan,district named after Gabit Musrepov,2021,1.015
+North Kazakhstan,district named after Gabit Musrepov,2022,1.45
+North Kazakhstan,district named after Gabit Musrepov,2023,1.015
+North Kazakhstan,district named after Gabit Musrepov,2024,1.61
+North Kazakhstan,district named after Gabit Musrepov,2025,1.8
