@@ -2,7 +2,7 @@
 
 Code and processed data for the conference paper
 
-> A. I. Yeleussinov and Jin Haochen, *An Open-Data Machine Learning System for In-Season Wheat Yield Forecasting in Northern Kazakhstan*.
+> Arman Yeleussinov and Jin Haochen, *An Open-Data Machine Learning System for In-Season Wheat Yield Forecasting in Northern Kazakhstan*.
 
 The system builds oblast-level predictors from ERA5-Land, MODIS and SMAP in Google Earth Engine, and issues detrended spring wheat yield forecasts at the end of each month from April to August for Akmola, Kostanay and North Kazakhstan. The forecasts come from the mean of ridge regression, random forest and gradient boosting, and are evaluated by leaving out one year at a time (2001–2025). The repository also contains the snow ablation, the 1995–2025 ERA5-only analysis, the SMAP check and the comparison with USDA World Agricultural Production forecasts.
 
