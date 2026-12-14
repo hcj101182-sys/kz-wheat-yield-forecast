@@ -30,7 +30,7 @@ RES = os.path.join(ROOT, "results")
 GAUL = {"Akmola": "Akmolinskaya", "Kostanay": "Kustanayskaya", "North Kazakhstan": "Severo-kazachstanskaya"}
 MONTH_OF_CUTOFF = {"Apr": 5, "May": 6, "Jun": 7, "Jul": 8, "Aug": 9}
 MODEL = "Mean"                                   # 事先规定：三个模型的平均
-FSET = {"Apr": "Base+Snow+Soil"}                 # 4 月底用当时能拿到的全部信息；其余时点用 Base
+FSET = {}                                        # 所有时点（含 4 月底）都用 Base，与表 II 一致
 B, SEED = 2000, 42
 
 
